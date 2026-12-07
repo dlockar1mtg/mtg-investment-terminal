@@ -1,6 +1,6 @@
 {
   "model_version": "precollector-v2",
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "horizon_months": 12,
   "sell_cost": 0.13,
   "buy_tiers": [
@@ -17,53 +17,53 @@
   },
   "tier_history": {
     "1": {
-      "cases": 358,
-      "avg_return": 0.2693826068841751,
-      "avg_net_return": 0.1043628679892323,
-      "share_profitable": 0.7541899441340782,
+      "cases": 374,
+      "avg_return": 0.27388285832486947,
+      "avg_net_return": 0.10827808674263643,
+      "share_profitable": 0.7620320855614974,
       "by_start_year": {
         "2024": 0.0586,
-        "2025": 0.161
+        "2025": 0.1642
       }
     },
     "2": {
-      "cases": 355,
-      "avg_return": 0.23298129780335639,
-      "avg_net_return": 0.07269372908892005,
-      "share_profitable": 0.6,
+      "cases": 370,
+      "avg_return": 0.24049618605744577,
+      "avg_net_return": 0.07923168186997782,
+      "share_profitable": 0.6135135135135135,
       "by_start_year": {
         "2024": 0.0189,
-        "2025": 0.1405
+        "2025": 0.1487
       }
     },
     "3": {
-      "cases": 354,
-      "avg_return": 0.2115873232643971,
-      "avg_net_return": 0.05408097124002548,
-      "share_profitable": 0.5536723163841808,
+      "cases": 370,
+      "avg_return": 0.21728979586283634,
+      "avg_net_return": 0.059042122400667606,
+      "share_profitable": 0.5702702702702702,
       "by_start_year": {
         "2024": -0.026,
-        "2025": 0.1535
+        "2025": 0.1549
       }
     },
     "4": {
-      "cases": 355,
-      "avg_return": 0.05033562154916145,
-      "avg_net_return": -0.08620800925222954,
-      "share_profitable": 0.2535211267605634,
+      "cases": 370,
+      "avg_return": 0.060553868265078796,
+      "avg_net_return": -0.07731813460938146,
+      "share_profitable": 0.27297297297297296,
       "by_start_year": {
         "2024": -0.1462,
-        "2025": -0.0106
+        "2025": 0.0019
       }
     },
     "5": {
-      "cases": 339,
-      "avg_return": -0.024658603516967855,
-      "avg_net_return": -0.15145298505976204,
-      "share_profitable": 0.1887905604719764,
+      "cases": 354,
+      "avg_return": -0.01329225761523271,
+      "avg_net_return": -0.14156426412525247,
+      "share_profitable": 0.20903954802259886,
       "by_start_year": {
         "2024": -0.2359,
-        "2025": -0.0475
+        "2025": -0.0359
       }
     }
   }
