@@ -1,12 +1,12 @@
 {
   "model_version": "collector-v2",
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "calibration": {
-    "intercept": 0.23389148646954133,
-    "sweet_spot": 0.051474503472463344,
-    "trend_rank": 0.0038355878234283504,
-    "price_rank": 0.12861427527387795,
-    "rows": 964
+    "intercept": 0.23640579492731836,
+    "sweet_spot": 0.04912367162185418,
+    "trend_rank": 0.00270089757539109,
+    "price_rank": 0.12669421018217736,
+    "rows": 1010
   },
   "buy_share": 0.25,
   "sell_cost": 0.13,
@@ -21,82 +21,82 @@
     "NO_PRICE": 1
   },
   "walk_forward": {
-    "test_months": 14,
+    "test_months": 15,
     "first_test_month": "2025-02",
-    "last_test_month": "2026-05",
+    "last_test_month": "2026-06",
     "horizon_months": 6,
     "sell_cost": 0.13,
     "quarters": {
       "1": {
-        "cases": 150,
-        "avg_net_return": 0.1673,
-        "p10_net_return": -0.1092,
-        "p50_net_return": 0.1543,
-        "p90_net_return": 0.4329,
-        "share_profitable": 0.76,
-        "avg_predicted_net_return": 0.1492
+        "cases": 162,
+        "avg_net_return": 0.1683,
+        "p10_net_return": -0.0943,
+        "p50_net_return": 0.1526,
+        "p90_net_return": 0.4305,
+        "share_profitable": 0.7778,
+        "avg_predicted_net_return": 0.147
       },
       "2": {
-        "cases": 141,
-        "avg_net_return": 0.1193,
-        "p10_net_return": -0.0903,
-        "p50_net_return": 0.1042,
-        "p90_net_return": 0.3392,
-        "share_profitable": 0.7447,
-        "avg_predicted_net_return": 0.0756
+        "cases": 152,
+        "avg_net_return": 0.116,
+        "p10_net_return": -0.0905,
+        "p50_net_return": 0.1029,
+        "p90_net_return": 0.3348,
+        "share_profitable": 0.7368,
+        "avg_predicted_net_return": 0.0757
       },
       "3": {
-        "cases": 146,
-        "avg_net_return": 0.1091,
-        "p10_net_return": -0.076,
-        "p50_net_return": 0.1193,
-        "p90_net_return": 0.3057,
-        "share_profitable": 0.7466,
-        "avg_predicted_net_return": 0.0258
+        "cases": 158,
+        "avg_net_return": 0.1062,
+        "p10_net_return": -0.0699,
+        "p50_net_return": 0.1141,
+        "p90_net_return": 0.2989,
+        "share_profitable": 0.7468,
+        "avg_predicted_net_return": 0.027
       },
       "4": {
-        "cases": 137,
-        "avg_net_return": 0.0793,
-        "p10_net_return": -0.067,
-        "p50_net_return": 0.0643,
-        "p90_net_return": 0.2414,
-        "share_profitable": 0.7445,
-        "avg_predicted_net_return": -0.0239
+        "cases": 148,
+        "avg_net_return": 0.0839,
+        "p10_net_return": -0.0645,
+        "p50_net_return": 0.0677,
+        "p90_net_return": 0.254,
+        "share_profitable": 0.75,
+        "avg_predicted_net_return": -0.0216
       }
     },
     "all_boxes": {
-      "cases": 574,
-      "avg_net_return": 0.1197,
-      "p10_net_return": -0.0857,
-      "p50_net_return": 0.107,
-      "p90_net_return": 0.333,
-      "share_profitable": 0.7491
+      "cases": 620,
+      "avg_net_return": 0.1195,
+      "p10_net_return": -0.0828,
+      "p50_net_return": 0.1056,
+      "p90_net_return": 0.3326,
+      "share_profitable": 0.7532
     },
-    "buy_quarter_edge": 0.0476,
+    "buy_quarter_edge": 0.0488,
     "recent": {
       "test_months": 6,
-      "first_test_month": "2025-10",
-      "last_test_month": "2026-05",
+      "first_test_month": "2025-11",
+      "last_test_month": "2026-06",
       "buy_quarter": {
-        "cases": 68,
-        "avg_net_return": 0.1501,
-        "p10_net_return": -0.1421,
-        "p50_net_return": 0.1494,
-        "p90_net_return": 0.3885,
-        "share_profitable": 0.7647
+        "cases": 69,
+        "avg_net_return": 0.1846,
+        "p10_net_return": -0.0664,
+        "p50_net_return": 0.1528,
+        "p90_net_return": 0.4201,
+        "share_profitable": 0.8551
       },
       "all_boxes": {
-        "cases": 261,
-        "avg_net_return": 0.1367,
-        "p10_net_return": -0.0782,
-        "p50_net_return": 0.1382,
-        "p90_net_return": 0.3331,
-        "share_profitable": 0.7854
+        "cases": 265,
+        "avg_net_return": 0.1545,
+        "p10_net_return": -0.0516,
+        "p50_net_return": 0.1497,
+        "p90_net_return": 0.343,
+        "share_profitable": 0.8302
       },
-      "buy_quarter_edge": 0.0134
+      "buy_quarter_edge": 0.0301
     },
-    "rank_correlation": 0.1729,
-    "share_months_rank_positive": 0.7857,
-    "status": "PROVISIONAL"
+    "rank_correlation": 0.165,
+    "share_months_rank_positive": 0.8,
+    "status": "VALIDATED"
   }
 }
