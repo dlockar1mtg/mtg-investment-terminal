@@ -1,6 +1,6 @@
 {
   "model_version": "precollector-v2",
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "horizon_months": 12,
   "sell_cost": 0.13,
   "buy_tiers": [
@@ -18,38 +18,38 @@
   "tier_history": {
     "1": {
       "cases": 374,
-      "avg_return": 0.27388285832486947,
-      "avg_net_return": 0.10827808674263643,
+      "avg_return": 0.27417266561856435,
+      "avg_net_return": 0.10853021908815098,
       "share_profitable": 0.7620320855614974,
       "by_start_year": {
         "2024": 0.0586,
-        "2025": 0.1642
+        "2025": 0.1647
       }
     },
     "2": {
       "cases": 370,
-      "avg_return": 0.24049618605744577,
-      "avg_net_return": 0.07923168186997782,
+      "avg_return": 0.24054759726585695,
+      "avg_net_return": 0.07927640962129553,
       "share_profitable": 0.6135135135135135,
       "by_start_year": {
         "2024": 0.0189,
-        "2025": 0.1487
+        "2025": 0.1488
       }
     },
     "3": {
       "cases": 370,
-      "avg_return": 0.21728979586283634,
-      "avg_net_return": 0.059042122400667606,
+      "avg_return": 0.2174238146576576,
+      "avg_net_return": 0.0591587187521621,
       "share_profitable": 0.5702702702702702,
       "by_start_year": {
         "2024": -0.026,
-        "2025": 0.1549
+        "2025": 0.1551
       }
     },
     "4": {
       "cases": 370,
-      "avg_return": 0.060553868265078796,
-      "avg_net_return": -0.07731813460938146,
+      "avg_return": 0.060557391231886575,
+      "avg_net_return": -0.07731506962825868,
       "share_profitable": 0.27297297297297296,
       "by_start_year": {
         "2024": -0.1462,
@@ -58,8 +58,8 @@
     },
     "5": {
       "cases": 354,
-      "avg_return": -0.01329225761523271,
-      "avg_net_return": -0.14156426412525247,
+      "avg_return": -0.013291746925963124,
+      "avg_net_return": -0.1415638198255879,
       "share_profitable": 0.20903954802259886,
       "by_start_year": {
         "2024": -0.2359,
