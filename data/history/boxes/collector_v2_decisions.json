@@ -1,6 +1,6 @@
 {
   "model_version": "collector-v2",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "calibration": {
     "intercept": 0.23545398103356052,
     "sweet_spot": 0.05082257326005979,
